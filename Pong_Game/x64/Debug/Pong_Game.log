@@ -1,0 +1,10 @@
+﻿  Pong_Game.cpp
+D:\codes_playground\Pong_Game\Pong_Game\Pong_Game.cpp(25,17): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+D:\codes_playground\Pong_Game\Pong_Game\Pong_Game.cpp(25,14): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+D:\codes_playground\Pong_Game\Pong_Game\Pong_Game.cpp(55,24): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+D:\codes_playground\Pong_Game\Pong_Game\Pong_Game.cpp(56,25): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+D:\codes_playground\Pong_Game\Pong_Game\Pong_Game.cpp(90,55): warning C4305: 'argument': truncation from 'double' to 'float'
+D:\codes_playground\Pong_Game\Pong_Game\Pong_Game.cpp(175,25): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  Pong_Game.vcxproj -> D:\codes_playground\Pong_Game\x64\Debug\Pong_Game.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.
